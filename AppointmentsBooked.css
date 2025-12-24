@@ -1,0 +1,121 @@
+/* ================= ADMIN APPOINTMENTS ================= */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* main wrapper */
+.appointments-admin {
+  min-height: 100vh;
+  width: 100%;               /* avoid 100vw scrollbar issue [web:84][web:96] */
+  padding: 40px;
+  background: radial-gradient(circle, #111, #000);
+  font-family: Arial, sans-serif;
+  color: #fff;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* heading area */
+.appointments-admin h2 {
+  text-align: center;
+  color: #f72585;
+  font-size: 34px;
+  margin-bottom: 5px;
+}
+
+.appointments-admin p {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+/* table wrapper should stretch but allow scroll if needed */
+.table-wrapper {
+  width: 100%;
+  flex: 1;
+  overflow-x: auto;          /* horizontal scroll on small screens [web:82] */
+}
+
+/* full-width table */
+.appointments-admin table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background: #1a1a1a;
+  box-shadow: 0 0 25px rgba(247, 37, 133, 0.3);
+  border-radius: 12px;
+}
+
+/* header */
+.appointments-admin th {
+  background: #000;
+  color: #f72585;
+  padding: 14px 10px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #333;
+  word-break: break-word;
+}
+
+/* body */
+.appointments-admin td {
+  padding: 12px 10px;
+  text-align: center;
+  color: #eee;
+  border-bottom: 1px solid #2a2a2a;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+/* row hover */
+.appointments-admin tbody tr:hover {
+  background: rgba(247, 37, 133, 0.08);
+}
+
+/* empty state */
+.empty {
+  padding: 30px;
+  color: #777;
+  text-align: center;
+}
+
+/* delete button */
+.delete-btn {
+  background: linear-gradient(135deg, #f72585, #b5179e);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(247, 37, 133, 0.6);
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .appointments-admin {
+    padding: 20px;
+  }
+
+  .appointments-admin h2 {
+    font-size: 26px;
+  }
+
+  .appointments-admin th,
+  .appointments-admin td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}

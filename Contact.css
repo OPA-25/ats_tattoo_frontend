@@ -1,0 +1,165 @@
+.contact-page {
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: radial-gradient(circle, #111, #000);
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.contact-page h2 {
+  text-align: center;
+  color: #f72585;
+  font-size: 36px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.contact-info {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Map container */
+.map-section {
+  height: 350px;
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(247, 37, 133, 0.4);
+}
+
+.map-section .leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* Distance calculator */
+.distance-box {
+  max-width: 500px;
+  margin: auto;
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(247, 37, 133, 0.3);
+}
+
+.distance-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.distance-box button {
+  background: linear-gradient(135deg, #f72585, #b5179e);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.distance-result {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.distance-result span {
+  color: #f72585;
+}
+
+/* Custom shop marker */
+.shop-marker {
+  background: transparent;
+}
+
+.shop-icon-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #000;
+  padding: 6px 10px;
+  border-radius: 30px;
+  box-shadow: 0 0 12px rgba(247, 37, 133, 0.8);
+  border: 1px solid #f72585;
+}
+
+.shop-icon-wrapper img {
+  width: 26px;
+  height: 26px;
+}
+
+.shop-icon-wrapper span {
+  color: #f72585;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* ========== ARTIST INFO STRIP ========== */
+
+.artist-strip {
+  max-width: 900px;
+  margin: 0 auto 30px auto;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: linear-gradient(
+      135deg,
+      rgba(247, 37, 133, 0.18),
+      rgba(5, 5, 10, 0.95)
+    );
+  border: 1px solid rgba(247, 37, 133, 0.55);
+  box-shadow: 0 0 24px rgba(247, 37, 133, 0.35);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.artist-photo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #f72585, #b5179e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 22px;
+  color: #fff;
+  box-shadow: 0 0 18px rgba(247, 37, 133, 0.7);
+  flex-shrink: 0;
+}
+
+.artist-copy h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: #ff6f91;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.artist-copy p {
+  margin: 0;
+  font-size: 14px;
+  color: #e0e0e0;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .artist-strip {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .artist-photo {
+    margin-bottom: 4px;
+  }
+}

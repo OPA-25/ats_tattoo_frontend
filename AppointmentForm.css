@@ -1,0 +1,92 @@
+/* ================= APPOINTMENT FORM THEME ================= */
+
+.ink-theme {
+  background: radial-gradient(circle, #111, #000);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(247, 37, 133, 0.4);
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+  max-width: 420px;
+  margin: auto;
+}
+
+/* TITLE */
+.ink-theme h2 {
+  color: #f72585;
+  text-align: center;
+  margin-bottom: 5px;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+
+.ink-theme p {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+/* INPUTS & TEXTAREA */
+.ink-theme input,
+.ink-theme textarea {
+  width: 100%;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.ink-theme input::placeholder,
+.ink-theme textarea::placeholder {
+  color: #777;
+}
+
+.ink-theme input:focus,
+.ink-theme textarea:focus {
+  outline: none;
+  border-color: #f72585;
+  box-shadow: 0 0 10px rgba(247, 37, 133, 0.5);
+}
+
+/* TEXTAREA */
+.ink-theme textarea {
+  resize: none;
+  min-height: 90px;
+}
+
+/* BUTTON */
+.ink-theme button {
+  width: 100%;
+  background: linear-gradient(135deg, #f72585, #b5179e);
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ink-theme button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(247, 37, 133, 0.7);
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .ink-theme {
+    padding: 30px 20px;
+  }
+
+  .ink-theme h2 {
+    font-size: 24px;
+  }
+}
